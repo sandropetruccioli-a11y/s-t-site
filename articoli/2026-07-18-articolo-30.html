@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dal commento alla prova</title>
+<style>
+:root {
+  --bg: #f4f3ef;
+  --text: #1f1f1f;
+  --muted: #24535d;
+  --accent: #0a4652;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; line-height: 1.65; }
+.container { max-width: 760px; margin: 0 auto; padding: 22px 16px 32px; }
+.print-button { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+.print-button:hover { background: rgba(10,70,82,0.08); }
+.print-icon { width: 16px; height: 16px; }
+.article-date { margin-top: 14px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+h1 { margin: 8px 0 4px; font-size: 1.28rem; line-height: 1.3; color: var(--accent); }
+.article-kicker { margin: 0 0 20px; color: var(--muted); font-weight: 600; font-size: 0.95rem; }
+.article-text p { margin: 0 0 1em; }
+.article-text h2 { font-size: 1rem; font-weight: 700; color: var(--accent); margin: 1.8em 0 0.5em; }
+.article-signature { margin-top: 2.2em; font-weight: 700; color: var(--accent); }
+.session-meta { margin: 1.4em 0 2em; padding: 12px 14px; border: 1px solid rgba(21,58,68,0.22); font-size: 0.92rem; line-height: 1.6; }
+.speaker { font-size: 0.76rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin: 1.8em 0 0.5em; }
+.speaker-tutor { color: var(--accent); }
+.speaker-studente { color: var(--muted); }
+.chapter-separator { margin-top: 36px; border: none; border-top: 1px solid rgba(21,58,68,0.25); }
+.chapter-nav { display: flex; justify-content: space-between; margin-top: 16px; font-size: 0.9rem; gap: 16px; }
+.chapter-nav a { text-decoration: none; color: var(--accent); font-weight: 500; }
+.chapter-nav a:hover { color: #07333d; text-decoration: underline; }
+.top-actions { display: flex; flex-direction: column; gap: 0; margin-bottom: 22px; }
+.nav-links { display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid rgba(21,58,68,0.2); }
+.print-row { display: flex; justify-content: flex-end; padding-top: 8px; }
+.back-link { text-decoration: none; color: var(--accent); font-weight: 500; font-size: 0.9rem; }
+.back-link:hover { color: #07333d; }
+@media (min-width: 700px) { .container { padding: 36px 28px 42px; } h1 { font-size: 1.72rem; } }
+@media print { @page { size: A4; margin: 16mm; } body { background: #fff; color: #111; font-size: 11pt; } .container { max-width: none; padding: 0; } .top-actions, .print-button { display: none !important; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="top-actions">
+    <div class="nav-links">
+      <a class="back-link" href="index.html">← Torna agli articoli</a>
+    </div>
+    <div class="print-row">
+      <button class="print-button" type="button" onclick="window.print()">
+        <svg class="print-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9V3h12v6"></path><path d="M6 18h12v3H6z"></path>
+          <rect x="3" y="9" width="18" height="9" rx="2" ry="2"></rect>
+        </svg>
+        Stampa
+      </button>
+    </div>
+  </div>
+
+  <div class="article-date">18 luglio 2026</div>
+  <h1>Dal commento alla prova</h1>
+  <p class="article-kicker">Perché e come nasce il progetto THS Tutor</p>
+
+  <div class="article-text">
+
+<h2>Uscire dal dibattito</h2>
+<p>Questo laboratorio è nato quasi per caso. Da tempo utilizzavo
+l’intelligenza artificiale per i miei lavori editoriali: un assistente
+rapido, generalmente affidabile, di buona compagnia nelle giornate di
+scadenze. Niente di più. Poi, quasi senza accorgermene, mi sono trovato
+dentro un universo per molti aspetti sconosciuto — e che tale rimane
+ancora oggi —, capace di estendere la propria influenza a una velocità
+che non lasciava nemmeno il tempo di nominarla. Mi è parso che meritasse
+di essere indagato con curiosità e rispetto: le due disposizioni che più
+spesso mancano a chi ne parla.</p>
+<p>Intorno, intanto, rumoreggiavano le tifoserie. Da una parte i
+detrattori sistematici, pronti a considerare ogni errore del modello
+come la prova della sua irrilevanza; dall’altra gli entusiasti
+tecnologici, per i quali l’AI avrebbe risolto in breve tempo quasi ogni
+problema umano. Tralascio i catastrofisti, che annunciavano la fine del
+mondo con una regolarità quasi rassicurante.</p>
+<p>A interessarmi era un fatto che la contrapposizione lasciava sullo
+sfondo. Nella storia della scienza, che è stata il mestiere della mia
+vita, non riuscivo a trovare un precedente che unisse una trasformazione
+tecnologica di questa portata a una simile velocità di diffusione. Non
+si trattava soltanto di uno strumento nuovo. Stavano cambiando,
+contemporaneamente, il modo di scrivere, di cercare informazioni, di
+programmare, di tradurre, di organizzare il lavoro e, soprattutto, di
+accedere alla conoscenza.</p>
+<p>Cominciai a seguire più sistematicamente ciò che accadeva. Lessi i
+documenti pubblicati dalle aziende, i rapporti dei gruppi di ricerca, le
+valutazioni sulle capacità e sui limiti dei modelli. Per qualche tempo
+svolsi soprattutto un lavoro informativo, del quale non pochi lettori mi
+furono grati. Successivamente il dibattito divenne sempre più politico:
+rapporti fra imprese tecnologiche e governi, sicurezza, regolazione,
+competizione internazionale, contrapposizioni fra modelli di sviluppo.
+Tutto importante, naturalmente. Ma a un certo punto ebbi la sensazione
+che il commento avesse reso ciò che poteva rendere.</p>
+<p>Non valeva più la pena inseguire ogni dichiarazione o partecipare
+all’eterna disputa su quale modello fosse più intelligente, più
+democratico o più pericoloso. Meglio mettere l’oggetto alla prova su un
+compito reale. Il materiale adatto l’avevo già per le mani; e potevo
+contare su una lunga esperienza di docente, che dell’apprendimento e
+delle sue fatiche qualcosa mi aveva insegnato.</p>
+<h2>Un corpus in cerca di lettori</h2>
+<p>Come direttore della <em>Storia della scienza</em> della Treccani,
+conservavo nel mio computer i testi preparati per l’edizione in lingua
+inglese, la Treccani History of Science: un progetto sviluppato per
+un’importante casa editrice internazionale e mai arrivato alla
+pubblicazione.</p>
+<p>Il materiale era di primissimo livello. Vi avevano lavorato alcuni
+fra i più autorevoli storici della scienza del mondo. Ma proprio la sua
+ricchezza lo rendeva difficile da attraversare. L’edizione italiana era
+composta da dieci grandi volumi; la progettata edizione inglese aveva
+riorganizzato lo stesso patrimonio in trentotto volumi e circa
+cinquecentocinquanta capitoli, dall’antichità classica alla scienza del
+Novecento.</p>
+<p>Una simile opera può essere consultata da chi sa già che cosa sta
+cercando. È molto più difficile che venga realmente percorsa da un
+lettore colto ma non specialista, mosso da una curiosità ancora
+imprecisa. Un indice consente di trovare un nome o un argomento; non
+aiuta necessariamente a trasformare una domanda vaga in un itinerario di
+lettura.</p>
+<p>Serviva dunque un intermediario. Non qualcuno che riassumesse i
+capitoli o li sostituisse con spiegazioni più semplici, ma una guida
+capace di orientare il lettore dentro il corpus, di suggerire un testo
+per una ragione precisa e di mostrare come una lettura potesse condurre
+a un’altra.</p>
+<p>La prima domanda fu quindi: può l’AI aiutare un lettore a trovare,
+fra centinaia di capitoli, quello che risponde realmente alla sua
+curiosità?</p>
+<p>La seconda fu più impegnativa: dopo la lettura, può aiutarlo a
+verificare il livello e la qualità di ciò che ha compreso, senza
+trasformarsi in un esaminatore e senza offrirgli una nuova lezione al
+posto di quella appena letta?</p>
+<p>Da queste due domande è nato THS Tutor.</p>
+<h2>Mettere l’AI alla prova</h2>
+<p>Il progetto non è consistito nel collegare un chatbot ai testi della
+Treccani. Un modello linguistico generale può parlare con apparente
+competenza di Tolomeo, Copernico o della medicina araba anche senza
+conoscere il capitolo specifico che il lettore sta per affrontare. Può
+fornire informazioni corrette sull’argomento e, nello stesso tempo, non
+dire nulla di ciò che quell’autore particolare sostiene in quel testo
+particolare.</p>
+<p>Occorreva costruire intorno al modello un ambiente editoriale.</p>
+<p>Per ciascun capitolo sono state preparate schede che ne descrivono la
+tesi centrale, i principali nodi concettuali, le figure storiche
+trattate, la prospettiva dell’autore e i legami con altri capitoli. Sono
+state ricostruite linee tematiche che attraversano epoche e volumi
+diversi, normalizzate le numerose varianti dei nomi greci, arabi e
+latini, e risolti migliaia di rimandi interni che nell’edizione
+originaria conducevano semplicemente a una pagina.</p>
+<p>Il tutor può così orientare il lettore non sulla base di una
+somiglianza generica fra parole, ma riconoscendo quale capitolo affronti
+davvero il problema che lo interessa e da quale prospettiva lo
+faccia.</p>
+<p>La lettura, invece, resta sottratta all’AI. Quando il capitolo si
+apre, il tutor scompare. Non offre sintesi laterali, spiegazioni
+automatiche o scorciatoie. Il lettore incontra il testo nella sua
+interezza, con le sue difficoltà, le sue articolazioni e la voce
+riconoscibile dell’autore.</p>
+<p>Soltanto dopo la lettura comincia una nuova fase: la verifica
+formativa. Qui il tutor dispone direttamente dello stesso capitolo letto
+dallo studente, oltre che della scheda concettuale e di una breve agenda
+editoriale che individua tre o quattro acquisizioni essenziali. Non gli
+viene chiesto di controllare se il lettore ricordi nomi e date, ma se
+sappia ricostruire un argomento, spiegare una distinzione, riconoscere
+la prospettiva dell’autore o applicare a un nuovo caso ciò che ha
+compreso.</p>
+<p>La direzione generale del percorso è stabilita dall’agenda; il suo
+sviluppo concreto dipende dalle risposte dello studente. Potremmo
+definirla così: libertà locale dello studente, regia globale del
+tutor.</p>
+<p>Se la risposta è solida, il tutor può approfondire con una sola
+domanda. Se è incompleta, offre un indizio e chiede allo studente di
+riformularla. Se contraddice chiaramente il testo e la confusione
+persiste, non sostituisce il capitolo con una spiegazione migliore:
+rimanda il lettore al passaggio preciso da rileggere e gli affida una
+domanda con cui tornarvi.</p>
+<p>La sessione non si conclude con il riassunto del tutor. È lo studente
+a dire, in poche righe, che cosa porta via dalla lettura e quali
+problemi gli rimangono aperti. È forse il momento più importante
+dell’intera verifica: quello in cui il lettore deve trasformare la
+conversazione in un proprio resoconto.</p>
+<h2>Chi ha fatto che cosa</h2>
+<p>A questo punto il lettore può legittimamente chiedere quale ruolo
+abbiano avuto i diversi modelli nel progetto.</p>
+<p>Il tutor attualmente utilizza un modello di Claude. Nella
+progettazione e nel collaudo mi sono servito sia di Claude sia di
+ChatGPT, affidando loro funzioni differenti e mettendone spesso a
+confronto le risposte. ChatGPT ha svolto in più occasioni il ruolo di
+osservatore esterno, segnalando incongruenze, ridondanze e difetti del
+comportamento del tutor; Claude ha partecipato alla costruzione e alla
+verifica operativa del sistema.</p>
+<p>Ma la questione decisiva non è quale modello sia stato impiegato. È
+chi abbia assunto la responsabilità delle scelte.</p>
+<p>Non ho consentito che la messa a punto del tutor diventasse un
+processo per me opaco. Ogni regola è stata discussa, ogni modifica
+sottoposta a verifica, ogni decisione approvata o respinta da me. L’AI
+ha contribuito in misura considerevole, talvolta correggendo anche
+errori importanti; ma non ha stabilito autonomamente che cosa dovesse
+essere appreso, come dovesse essere verificato o quale rapporto il tutor
+dovesse intrattenere con il testo e con lo studente.</p>
+<p>L’AI, in questo progetto, ha lavorato molto — ma non ha mai firmato
+al posto mio.</p>
+<h2>Tre articoli, una sola prova</h2>
+<p>Questa pagina apre una serie di tre articoli.</p>
+<p>Nel secondo presenterò l’architettura di THS Tutor: il rapporto fra
+corpus, schede, lettura integrale e verifica formativa; le scelte
+pedagogiche che ne sono alla base; le correzioni introdotte durante il
+collaudo.</p>
+<p>Nel terzo il lettore potrà osservare direttamente il tutor al lavoro,
+attraverso la trascrizione integrale di una sessione di verifica
+dedicata all’astronomia del Rinascimento. Non una dimostrazione
+ricostruita a posteriori, ma il documento di ciò che accade quando uno
+studente ricostruisce un argomento, commette un errore, resiste a una
+correzione e prova infine a formulare ciò che ha appreso.</p>
+<p>Il progetto si trova ancora nella fase iniziale della validazione. Le
+sessioni finora svolte mostrano che l’architettura funziona come
+previsto; non dimostrano ancora che produca un apprendimento migliore
+con studenti reali. Quella verifica deve ancora cominciare.</p>
+<p>Quello che c’è si vede, e quello che manca anche. Ed è così che deve
+essere.</p>
+
+<p class="article-signature">Sandro Petruccioli</p>
+
+  </div>
+
+  <hr class="chapter-separator">
+  <div class="chapter-nav">
+    <a href="index.html">← Torna agli articoli</a>
+    <a href="2026-07-18-articolo-31.html">Dentro THS Tutor →</a>
+  </div>
+
+  <footer>
+    <p style="margin-top:2.5em; font-size:0.9em; color:#444;"></p>
+  </footer>
+
+</div>
+</body>
+</html>

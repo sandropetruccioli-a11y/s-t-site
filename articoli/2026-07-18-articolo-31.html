@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dentro THS Tutor</title>
+<style>
+:root {
+  --bg: #f4f3ef;
+  --text: #1f1f1f;
+  --muted: #24535d;
+  --accent: #0a4652;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; line-height: 1.65; }
+.container { max-width: 760px; margin: 0 auto; padding: 22px 16px 32px; }
+.print-button { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+.print-button:hover { background: rgba(10,70,82,0.08); }
+.print-icon { width: 16px; height: 16px; }
+.article-date { margin-top: 14px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+h1 { margin: 8px 0 4px; font-size: 1.28rem; line-height: 1.3; color: var(--accent); }
+.article-kicker { margin: 0 0 20px; color: var(--muted); font-weight: 600; font-size: 0.95rem; }
+.article-text p { margin: 0 0 1em; }
+.article-text h2 { font-size: 1rem; font-weight: 700; color: var(--accent); margin: 1.8em 0 0.5em; }
+.article-signature { margin-top: 2.2em; font-weight: 700; color: var(--accent); }
+.session-meta { margin: 1.4em 0 2em; padding: 12px 14px; border: 1px solid rgba(21,58,68,0.22); font-size: 0.92rem; line-height: 1.6; }
+.speaker { font-size: 0.76rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin: 1.8em 0 0.5em; }
+.speaker-tutor { color: var(--accent); }
+.speaker-studente { color: var(--muted); }
+.chapter-separator { margin-top: 36px; border: none; border-top: 1px solid rgba(21,58,68,0.25); }
+.chapter-nav { display: flex; justify-content: space-between; margin-top: 16px; font-size: 0.9rem; gap: 16px; }
+.chapter-nav a { text-decoration: none; color: var(--accent); font-weight: 500; }
+.chapter-nav a:hover { color: #07333d; text-decoration: underline; }
+.top-actions { display: flex; flex-direction: column; gap: 0; margin-bottom: 22px; }
+.nav-links { display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid rgba(21,58,68,0.2); }
+.print-row { display: flex; justify-content: flex-end; padding-top: 8px; }
+.back-link { text-decoration: none; color: var(--accent); font-weight: 500; font-size: 0.9rem; }
+.back-link:hover { color: #07333d; }
+@media (min-width: 700px) { .container { padding: 36px 28px 42px; } h1 { font-size: 1.72rem; } }
+@media print { @page { size: A4; margin: 16mm; } body { background: #fff; color: #111; font-size: 11pt; } .container { max-width: none; padding: 0; } .top-actions, .print-button { display: none !important; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="top-actions">
+    <div class="nav-links">
+      <a class="back-link" href="index.html">← Torna agli articoli</a>
+    </div>
+    <div class="print-row">
+      <button class="print-button" type="button" onclick="window.print()">
+        <svg class="print-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9V3h12v6"></path><path d="M6 18h12v3H6z"></path>
+          <rect x="3" y="9" width="18" height="9" rx="2" ry="2"></rect>
+        </svg>
+        Stampa
+      </button>
+    </div>
+  </div>
+
+  <div class="article-date">18 luglio 2026</div>
+  <h1>Dentro THS Tutor</h1>
+  <p class="article-kicker">Come si costruisce un tutor ancorato ai testi</p>
+
+  <div class="article-text">
+
+<p>Nel primo articolo ho raccontato perché, dopo avere seguito e
+commentato per mesi gli sviluppi dell’intelligenza artificiale, ho
+deciso di metterla alla prova su un compito reale. Il compito era
+rendere percorribile la Treccani History of Science: circa
+cinquecentocinquanta capitoli, firmati da specialisti, che attraversano
+la storia della scienza dall’antichità al Novecento.</p>
+<p>Qui vorrei entrare dentro il progetto e descrivere per grandi linee
+che cosa è stato necessario costruire perché un modello linguistico
+potesse orientare un lettore in un corpus di questa natura e aiutarlo,
+dopo la lettura, a verificare ciò che aveva compreso.</p>
+<p>Non è bastato collegare un chatbot a una raccolta di testi. È stato
+necessario edificare intorno al modello una vera infrastruttura
+editoriale.</p>
+<h2>Tre tempi distinti</h2>
+<p>THS Tutor organizza il percorso del lettore in tre momenti:
+orientamento, lettura e verifica. La distinzione non è soltanto
+funzionale. Ciascun momento corrisponde a un’operazione cognitiva
+diversa e richiede un diverso comportamento dell’intelligenza
+artificiale.</p>
+<p>Nel primo momento, quello dell’orientamento, il lettore non possiede
+necessariamente una domanda già ben formulata. Può arrivare con una
+curiosità generica — il rapporto fra astronomia e astrologia, la nascita
+della sperimentazione, la trasmissione della scienza greca al mondo
+islamico — senza conoscere i termini tecnici o sapere in quale epoca e
+in quale volume cercare.</p>
+<p>Un indice tradizionale è utile a chi sa già che cosa vuole trovare.
+Il tutor deve invece lavorare nella zona precedente: aiutare il lettore
+a trasformare un interesse ancora indistinto in una domanda abbastanza
+precisa da rendere possibile una scelta.</p>
+<p>Il dialogo iniziale deve perciò essere breve. Il tutor formula una o
+due domande di rilancio, individua il problema che interessa il lettore
+e propone un capitolo indicando sempre il titolo, l’autore e la ragione
+della scelta. Non dice semplicemente «leggi il capitolo 27», ma spiega
+perché quel testo può rispondere alla domanda posta.</p>
+<p>Può anche dichiarare che la risposta non si trova nel corpus. È una
+funzione meno appariscente, ma decisiva. Un chatbot generalista tende a
+rispondere comunque, ricorrendo alle conoscenze acquisite durante
+l’addestramento. Un tutor legato a un’opera determinata deve invece
+saper riconoscere i confini di quell’opera. Quando il materiale
+pertinente non esiste, non improvvisa.</p>
+<p>Il secondo momento è la lettura. Qui l’AI scompare.</p>
+<p>Il capitolo viene presentato nella sua forma integrale, con la
+struttura, le note, le immagini e gli apparati previsti. Non compaiono
+riassunti laterali, glossari automatici, spiegazioni attivabili con un
+clic o domande che interrompano il testo.</p>
+<p>Sarebbe stato tecnicamente facile aggiungere questi strumenti.
+Abbiamo scelto di non farlo. Ogni assistenza offerta durante la lettura
+rischiava infatti di diventare una scorciatoia e di spostare
+progressivamente l’attenzione dal testo alla spiegazione del testo.</p>
+<p>Il lettore deve poter incontrare direttamente la voce dell’autore,
+sostare in un passaggio difficile, formulare un dubbio e perfino
+fraintendere. La verifica arriverà dopo. Mescolare lettura e dialogo
+avrebbe indebolito entrambe.</p>
+<p>Il terzo momento è la verifica formativa. Dopo avere letto il
+capitolo, lo studente torna al tutor. Non incontra un esaminatore e non
+affronta un quiz su nomi, date o definizioni. Gli viene chiesto di
+ricostruire con parole proprie alcuni passaggi decisivi e di mostrare
+come li ha compresi.</p>
+<p>È in questa terza fase che il progetto ha subito le modifiche più
+profonde durante il collaudo.</p>
+<h2>Una verifica guidata, non un dialogo senza direzione</h2>
+<p>Inizialmente avevamo immaginato una conversazione quasi interamente
+guidata dagli interessi dello studente. Il tutor avrebbe aperto il
+dialogo chiedendo che cosa lo avesse colpito o che cosa desiderasse
+approfondire, e avrebbe seguito da lì il percorso della
+conversazione.</p>
+<p>La sperimentazione ha mostrato il limite di questa impostazione. Una
+conversazione interessante non coincide necessariamente con una verifica
+dell’apprendimento. Il dialogo poteva fermarsi a lungo su un tema
+marginale, trascurare i nodi essenziali del capitolo oppure trasformarsi
+in un seminario nel quale il tutor esibiva conoscenze ulteriori.</p>
+<p>Per ciascun capitolo viene ora predisposta una breve agenda di
+verifica. Contiene tre o quattro argomenti cruciali, scelti
+editorialmente, e associa a ciascuno un’operazione intellettuale.</p>
+<p>Lo studente può essere chiamato a ricostruire un processo storico,
+spiegare la ragione di una scelta metodologica, applicare una
+distinzione, riconoscere la prospettiva dell’autore o collegare il
+capitolo a una linea più ampia.</p>
+<p>Il tutor conduce il passaggio fra gli argomenti, ma non predetermina
+le risposte né la profondità della discussione. Dentro ogni tema, il
+percorso dipende da ciò che lo studente dice: da una comprensione
+solida, da un’incertezza, da una tesi personale o da un errore.</p>
+<p>La formula che meglio descrive questo equilibrio è: libertà locale
+dello studente, regia globale del tutor.</p>
+<p>Il tutor pone una domanda alla volta. Se la risposta è adeguata, può
+introdurre un solo approfondimento, per verificare che la comprensione
+non sia puramente verbale. Se è incompleta, offre un elemento e chiede
+allo studente di riformulare. Non deve produrre al suo posto la
+distinzione o la sintesi che egli potrebbe ancora raggiungere.</p>
+<p>Quando invece una risposta contraddice chiaramente il capitolo, la
+prima correzione avviene attraverso un’indicazione circoscritta. Se
+l’errore persiste, il tutor non continua ad ampliare la propria
+spiegazione: rimanda lo studente al passaggio preciso del testo e gli
+assegna una domanda con cui rileggerlo.</p>
+<p>La rilettura non è una sanzione. È il riconoscimento che la fonte, e
+non il tutor, deve avere l’ultima parola su ciò che l’autore ha
+scritto.</p>
+<p>Anche la conclusione della sessione segue questa logica. Non è il
+tutor a riepilogare ciò che lo studente avrebbe dovuto apprendere.
+Quando gli argomenti dell’agenda sono stati attraversati, invita lo
+studente a dire in poche righe che cosa porta via dalla lettura e quali
+questioni gli rimangono aperte.</p>
+<p>Il resoconto finale dello studente è la forma più pura di verifica:
+lo costringe a selezionare, ordinare e formulare in una voce propria ciò
+che fino a quel momento è emerso attraverso il dialogo.</p>
+<h2>Il corpus come infrastruttura</h2>
+<p>Perché un tutor possa svolgere queste funzioni deve conoscere il
+materiale sul quale lavora. Può sembrare una condizione ovvia, ma è
+proprio il punto in cui molti impieghi dell’AI risultano fragili.</p>
+<p>Un modello generalista può parlare in modo convincente di Tolomeo,
+Copernico o dell’astronomia islamica senza avere mai letto lo specifico
+capitolo proposto allo studente. La sua risposta può essere corretta in
+senso generale e tuttavia estranea al testo.</p>
+<p>Può ricostruire ciò che comunemente si pensa di Copernico, ma non la
+particolare interpretazione che ne offre J.V. Field. Può conoscere la
+critica araba a Tolomeo, ma non classificare un’obiezione nel modo in
+cui la classifica George Saliba. Può quindi correggere lo studente sulla
+base di una conoscenza storica plausibile, ma diversa dalla lettura che
+dovrebbe essere verificata.</p>
+<p>THS Tutor deve lavorare su questo corpus, non semplicemente intorno
+agli argomenti trattati dal corpus.</p>
+<p>Per ottenere questo risultato, ogni capitolo è accompagnato da una
+scheda concettuale. La scheda registra la tesi centrale, la struttura
+dell’argomentazione, i nodi principali, le figure storiche coinvolte, i
+prerequisiti, la prospettiva dell’autore e le relazioni con altri testi
+dell’opera.</p>
+<p>Non viene mostrata allo studente e non è destinata a sostituire il
+capitolo. È una mappa interna che permette al tutor di sapere quale
+testo proporre, che cosa lo caratterizza e in quale direzione può
+proseguire il percorso.</p>
+<p>Le schede sono prodotte attraverso un processo iterativo. Il modello
+esamina il capitolo e propone una prima ricostruzione; l’editore
+controlla, corregge, integra e decide quali elementi abbiano reale
+valore per l’orientamento. La griglia generale rimane stabile, ma la sua
+applicazione deve adattarsi ai diversi campi: una scheda sulla
+matematica ellenistica non può essere organizzata esattamente come una
+scheda sulla medicina medievale o sulla fisica quantistica.</p>
+<p>La sperimentazione ha tuttavia mostrato che la scheda, per quanto
+accurata, non è sufficiente nella fase di verifica.</p>
+<h2>Scheda e testo: due forme di conoscenza</h2>
+<p>La scheda permette al tutor di vedere il capitolo dall’alto. Ne
+indica l’architettura, le tesi, le relazioni e la posizione nel corpus.
+Non conserva però necessariamente ogni esempio, ogni cautela, ogni
+precisazione terminologica o ogni passaggio secondario.</p>
+<p>Nelle prime prove il tutor svolgeva la verifica basandosi
+prevalentemente sulla scheda. Il dialogo risultava generalmente
+plausibile, ma non sempre riusciva a seguire con precisione una
+particolare osservazione dello studente o a distinguere fra una
+parafrasi legittima e uno spostamento della tesi dell’autore.</p>
+<p>Abbiamo quindi deciso che, durante la verifica, il tutor dovesse
+ricevere anche il testo integrale dello stesso capitolo appena letto
+dallo studente.</p>
+<p>Le due risorse hanno funzioni differenti. La scheda offre la mappa;
+il testo offre il terreno concreto sul quale si svolge il confronto. La
+prima consente di orientare il percorso, il secondo permette di
+verificare la lettera dell’autore.</p>
+<p>Tutor e studente non discutono più soltanto dello stesso argomento.
+Fanno riferimento allo stesso oggetto testuale.</p>
+<p>La distinzione ha anche una conseguenza sulla disciplina
+dell’attribuzione. Sul capitolo appena letto, il tutor può affermare che
+l’autore sostiene o distingue qualcosa soltanto dopo averlo verificato
+nel testo. Sugli altri capitoli dispone invece delle schede e non può
+attribuire ai loro autori tesi più precise di quelle documentate. Quando
+introduce una conoscenza generale, deve farlo nella propria voce, senza
+presentarla come se appartenesse al testo.</p>
+<p>Senza le schede, il tutor sarebbe un chatbot generalista travestito
+da specialista. Senza il capitolo integrale, conoscerebbe la mappa ma
+non avrebbe veramente letto ciò che ha letto lo studente.</p>
+<p>Alla fine di questa prima fase, THS Tutor dispone dunque di quattro
+strumenti distinti: il testo integrale garantisce la fedeltà alla
+lettura; la scheda fornisce la mappa editoriale; l’agenda stabilisce che
+cosa è essenziale verificare; il protocollo dialogico determina come
+farlo senza trasformare il confronto in un quiz o in una nuova
+lezione.</p>
+<p>Rimaneva da capire se questi quattro livelli avrebbero funzionato
+insieme. Era il momento di mettere alla prova non più soltanto l’idea,
+ma il comportamento concreto del tutor.</p>
+<h2>Una sessione esemplare</h2>
+<p>Per mostrare come questi elementi operino insieme, nel terzo articolo
+presenterò integralmente una sessione di verifica relativa ad Astronomy,
+il capitolo di J.V. Field dedicato all’astronomia rinascimentale. La
+conversazione è stata scelta perché mette il tutor davanti a difficoltà
+diverse: non soltanto un’incertezza dello studente, ma due
+interpretazioni plausibili e largamente diffuse che non coincidono con
+la ricostruzione proposta dall’autrice.</p>
+<p>Lo studente suppone dapprima che Copernico abbia fatto cadere
+immediatamente la tradizionale separazione fra astronomia matematica e
+filosofia naturale. Attribuisce poi allo stesso Copernico la prefazione
+del De revolutionibus nella quale le ipotesi astronomiche vengono
+presentate come semplici strumenti di calcolo. Il tutor deve ricondurre
+la prima affermazione alla continuità disciplinare sottolineata da Field
+e distinguere, nella seconda, la posizione di Copernico dalla prefazione
+anonima aggiunta da Andreas Osiander.</p>
+<p>Il valore della sessione non risiede soltanto nelle correzioni.
+Permette di osservare come il tutor si appoggi al testo, come ricavi
+dalla struttura stessa del testo i punti da verificare — il regime
+previsto per i capitoli la cui agenda editoriale non è ancora stata
+compilata —, quanto spazio lasci allo studente e come conduca infine il
+dialogo verso un resoconto formulato da chi ha letto. La conversazione
+non è stata riscritta per offrire un esempio ideale: documenta il
+comportamento effettivo del sistema, comprese le sue persistenti
+tendenze a spiegare più di quanto sarebbe necessario.</p>
+<h2>Che cosa è stato validato</h2>
+<p>Le prove condotte finora sono state svolte prevalentemente con
+studenti simulati. Non dimostrano ancora che THS Tutor migliori
+l’apprendimento di studenti reali.</p>
+<p>Dimostrano però qualcosa di preliminare e necessario: che il sistema
+può essere sottoposto a una procedura controllata; che riceve i
+materiali corretti; che distingue le affermazioni dell’autore dalla
+conoscenza generale; che attraversa i nodi stabiliti nell’agenda; che
+riconosce un errore e conduce la sessione verso un bilancio formulato
+dallo studente.</p>
+<p>Si tratta di una validazione funzionale e pedagogica del
+comportamento del tutor, non ancora di una prova di efficacia
+formativa.</p>
+<p>La fase successiva dovrà coinvolgere lettori reali e confrontare
+condizioni diverse: la lettura senza tutor, la lettura accompagnata da
+un modello generalista e la lettura seguita da THS Tutor.</p>
+<p>Non sarà sufficiente misurare quante informazioni vengano ricordate
+immediatamente. Occorrerà valutare la capacità di ricostruire
+l’argomentazione dell’autore, distinguere fra testo e conoscenza
+generale, trasferire una distinzione a un caso nuovo, formulare domande
+pertinenti e conservare la comprensione nel tempo.</p>
+<p>Il progetto non ha dunque ancora dimostrato che uno studente impari
+meglio. Ha costruito però le condizioni perché questa domanda possa
+essere posta in modo serio.</p>
+<p>La conversazione presentata nel prossimo articolo consentirà di
+giudicare direttamente la prova fin qui raggiunta: non ancora
+l’efficacia dell’apprendimento, ma il comportamento concreto del tutor
+quando deve accertare una comprensione, correggere un’attribuzione e
+restituire infine la parola allo studente.</p>
+
+<p class="article-signature">Sandro Petruccioli</p>
+
+  </div>
+
+  <hr class="chapter-separator">
+  <div class="chapter-nav">
+    <a href="2026-07-18-articolo-30.html">← Dal commento alla prova</a>
+    <a href="2026-07-18-articolo-32.html">Il tutor alla prova →</a>
+  </div>
+
+  <footer>
+    <p style="margin-top:2.5em; font-size:0.9em; color:#444;"></p>
+  </footer>
+
+</div>
+</body>
+</html>
