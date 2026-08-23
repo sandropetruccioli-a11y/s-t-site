@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I paradossi della sovranità</title>
+<style>
+:root {
+  --bg: #f4f3ef;
+  --text: #1f1f1f;
+  --muted: #24535d;
+  --accent: #0a4652;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; line-height: 1.65; }
+.container { max-width: 760px; margin: 0 auto; padding: 22px 16px 32px; }
+.print-button { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+.print-button:hover { background: rgba(10,70,82,0.08); }
+.print-icon { width: 16px; height: 16px; }
+.article-date { margin-top: 14px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+h1 { margin: 8px 0 4px; font-size: 1.28rem; line-height: 1.3; color: var(--accent); }
+.article-kicker { margin: 0 0 20px; color: var(--muted); font-weight: 600; font-size: 0.95rem; }
+.article-text p { margin: 0 0 1em; }
+.article-text h2 { font-size: 1rem; font-weight: 700; color: var(--accent); margin: 1.8em 0 0.5em; }
+.article-signature { margin: 2.2em 0 0; font-weight: 700; color: var(--accent); }
+.bib { margin-top: 2em; padding-top: 1em; border-top: 1px solid rgba(21,58,68,0.2); font-size: 0.88rem; color: #555; }
+.bib h3 { font-size: 0.9rem; color: var(--accent); margin: 0 0 0.8em; }
+.bib ol { margin: 0; padding-left: 1.4em; }
+.bib li { margin-bottom: 0.8em; line-height: 1.5; }
+.bib a { color: var(--accent); }
+.chapter-separator { margin-top: 36px; border: none; border-top: 1px solid rgba(21,58,68,0.25); }
+.chapter-nav { display: flex; justify-content: space-between; margin-top: 16px; font-size: 0.9rem; gap: 16px; }
+.chapter-nav a { text-decoration: none; color: var(--accent); font-weight: 500; }
+.chapter-nav a:hover { color: #07333d; text-decoration: underline; }
+.top-actions { display: flex; flex-direction: column; gap: 0; margin-bottom: 22px; }
+.nav-links { display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid rgba(21,58,68,0.2); }
+.print-row { display: flex; justify-content: flex-end; padding-top: 8px; }
+.back-link { text-decoration: none; color: var(--accent); font-weight: 500; font-size: 0.9rem; }
+.back-link:hover { color: #07333d; }
+@media (min-width: 700px) { .container { padding: 36px 28px 42px; } h1 { font-size: 1.72rem; } }
+@media print { @page { size: A4; margin: 16mm; } body { background: #fff; color: #111; font-size: 11pt; } .container { max-width: none; padding: 0; } .top-actions, .print-button { display: none !important; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="top-actions">
+    <div class="nav-links">
+      <a class="back-link" href="index.html">← Torna agli articoli</a>
+    </div>
+    <div class="print-row">
+      <button class="print-button" type="button" onclick="window.print()">
+        <svg class="print-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9V3h12v6"></path><path d="M6 18h12v3H6z"></path>
+          <rect x="3" y="9" width="18" height="9" rx="2" ry="2"></rect>
+        </svg>
+        Stampa
+      </button>
+    </div>
+  </div>
+
+  <div class="article-date">23 agosto 2026</div>
+  <h1>I paradossi della sovranità</h1>
+  <p class="article-kicker">Onda o particella: dipende dall’apparato che la misura</p>
+
+  <div class="article-text">
+
+<p>Nella storia della scienza i paradossi non sono incidenti di percorso: sono strumenti. Alcuni hanno preparato scoperte; altri sono serviti a mettere a nudo le incongruenze, vere o presunte, di una teoria. Si pensi al paradosso dei gemelli: uno resta a terra, l’altro viaggia a velocità prossime a quella della luce e torna più giovane. Sembra un’offesa al senso comune; e di paradosso in effetti si tratta, ma di un paradosso che si dissolve. Si dissolve appena si osserva che i due viaggiatori non sono intercambiabili — uno solo accelera, uno solo inverte la rotta. E ciò che resta dopo la dissoluzione, la dilatazione dei tempi, non è un artificio da esperimento mentale: la misurano gli orologi atomici portati in volo, la vita media dei muoni che piovono dall’alta atmosfera, le correzioni senza le quali un navigatore satellitare sbaglierebbe strada di chilometri.
+</p>
+<p>Non tutti i paradossi, però, si lasciano congedare così. Il più tenace si trova nella teoria che ci permette di indagare il mondo microscopico, una delle più solide di cui disponiamo. Elettroni e quanti di luce, interrogati da un apparato, si mostrano come onde; interrogati da un altro, come particelle: comportamenti inconciliabili, entrambi necessari, mai simultanei. Che cosa sia la realtà quando nessun apparato la interroga — la domanda che Einstein oppose a Bohr con il celebre argomento del 1935 — resta a tutt’oggi senza una risposta condivisa. Qui la fisica non ci fornisce una certezza, ci riserva un’inquietudine.
+</p>
+<p>E poi ci sono i paradossi fioriti nel dominio della logica. «Questa frase è falsa»: quattro parole bastano a mettere in crisi l’idea che ogni enunciato sia vero oppure falso. Il barbiere che rade tutti e soli coloro che non si radono da sé non sa più che fare di se stesso. Sotto la varietà, un tratto comune: ogni paradosso, a guardarlo da vicino, è una premessa nascosta che chiede di essere scovata — un assunto che davamo per ovvio e che l’argomento costringe a esibire.
+</p>
+<p>Ma non è di questo che voglio parlare, per quanto l’argomento mi abbia sempre affascinato. Oggi voglio parlare dei paradossi della sovranità. Siamo, come si capisce, lontani dal terreno rigoroso della conoscenza scientifica: qui si tratta delle regole della convivenza e di ciò che comunemente chiamiamo sistema democratico; le leggi della logica e il rigore della matematica non vi hanno residenza stabile, e al loro posto ci sono convenzioni e opportunità. Eppure il paradosso esiste. E per accorgersene basta leggere ciò che si propone, in Italia, a proposito della nuova legge elettorale.
+</p>
+<p>La promessa è enunciata con solennità: applicare la Costituzione, restituire al popolo la sovranità che essa gli riconosce; che sia dunque il popolo a decidere chi lo governa. Un principio, si direbbe, sacrosanto. Il problema è che la sovranità, se da una parte la dai, dall’altra la togli. Se è il popolo che la sera delle elezioni — attraverso congegni non sempre lineari, dove compaiono premi di maggioranza e meccanismi analoghi — decide chi governerà per l’intera legislatura, nello stesso momento si contrae la sovranità di un altro organo che la Costituzione chiama in causa proprio quando si parla di sovranità popolare: il Parlamento. Nell’ordinamento vigente la legittimazione del governo è sì popolare, ma veicolata: passa per le Camere, che a qualsiasi governo danno — e possono togliere — la fiducia. Investire direttamente il popolo della scelta significa, nello stesso atto, svuotare la mediazione che quella scelta doveva sostenere. Un primo punto fermo, dunque: si modifica il modo in cui la sovranità popolare viene esercitata, senza mettere mano al dettato costituzionale.
+</p>
+<p>Ma il paradosso, quello vero, è un passo più in là. Si investe il popolo del compito più alto che si possa immaginare — scegliere direttamente chi lo governa — e, nello stesso disegno, gli si sottrae il resto. I propri rappresentanti il popolo non li sceglie: li trova già disposti in liste compilate altrove, dalle segreterie. Il soggetto chiamato a guidare il governo, e con lui il programma, non emergono da alcun processo pubblico al quale il cittadino possa concorrere: in altre democrazie esiste, con le primarie, un congegno articolato che consente agli elettori di intervenire nella selezione delle candidature; qui niente di simile è previsto né richiesto. Le alleanze, infine, si definiscono per accordi e mediazioni fra partiti, soggetti che restano, fino a prova contraria, associazioni private la cui vita interna resta spesso opaca quanto alle regole di funzionamento e alle fonti di finanziamento.
+</p>
+<p>La parola «sovranità», a ben vedere, viene usata in due sensi che non coincidono. C’è la sovranità come investitura: scegliere chi governa. E c’è la sovranità come rappresentanza: scegliere da chi farsi rappresentare e, per mezzo di quei rappresentanti, controllare chi governa. Il disegno massimizza la prima prosciugando la seconda; e chiama l’intera operazione <em>restituzione</em>.
+</p>
+<p>Si dirà: si tratta di una contraddizione. Non esattamente, e la sfumatura conta. Una contraddizione chiede soltanto di essere eliminata; un paradosso chiede di essere capito. I logici distinguono i paradossi <em>falsidici</em>, dove l’apparenza inganna e l’assurdo si dissolve — i gemelli, appunto —, dai paradossi <em>veridici</em>, dove la conclusione che pare assurda è, semplicemente, vera. Il nostro assomiglia piuttosto a un paradosso veridico: suona impossibile che dare la sovranità equivalga a toglierla, ed è precisamente questo il meccanismo che il disegno produce.
+</p>
+<p>La sovranità, per così dire, è come nell’esperimento delle due fenditure: onda o particella, a seconda dell’apparato che la misura. E in questa storia la parola ‘apparato’ ha, non per caso, due sensi. C’è l’apparato di misura, che decide se vedremo l’onda o la particella; e c’è l’apparato di partito, che decide quale faccia della sovranità ci verrà mostrata — piena e solenne il giorno del voto, evanescente in tutti i giorni che lo preparano. Dipende da dove la si guarda; o meglio, dagli interessi in gioco.
+</p>
+<p>C’è infine chi dal paradosso esce rifiutando la misura: non votando. Ed è una soluzione a sua volta paradossale, perché si rinuncia a esercitare la sovranità, e quella rinuncia è l’ultimo esercizio di sovranità rimasto. Ma nel mondo delle urne il non farsi misurare non lascia la sovranità sospesa in qualche sovrapposizione di stati, come quella prevista dalla meccanica quantistica: la consegna, in silenzio, a chi resta. L’astensione non sospende la misura; la delega. Non è un rimprovero a chi non vota, né tantomeno una legittimazione: è la constatazione di dove il paradosso conduce. Un paradosso veridico, appunto. E i paradossi veridici non si confutano: si subiscono — finché qualcuno non trova la premessa nascosta che li genera, e decide di cambiarla.
+</p>
+
+<p class="article-signature">Sandro Petruccioli</p>
+
+  </div>
+
+  <hr class="chapter-separator">
+  <div class="chapter-nav">
+    <a href="2026-06-07-articolo-26.html" style="margin-left:auto">Leggi anche: «La Costituzione italiana e le geometrie non euclidee» →</a>
+  </div>
+
+  <footer>
+    <p style="margin-top:2.5em; font-size:0.9em; color:#444;"></p>
+  </footer>
+
+</div>
+</body>
+</html>
