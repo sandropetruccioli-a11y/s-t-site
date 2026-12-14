@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gli spalti deserti</title>
+<style>
+:root {
+  --bg: #f4f3ef;
+  --text: #1f1f1f;
+  --muted: #24535d;
+  --accent: #0a4652;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; line-height: 1.65; }
+.container { max-width: 760px; margin: 0 auto; padding: 22px 16px 32px; }
+.print-button { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+.print-button:hover { background: rgba(10,70,82,0.08); }
+.print-icon { width: 16px; height: 16px; }
+.article-date { margin-top: 14px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+h1 { margin: 8px 0 4px; font-size: 1.28rem; line-height: 1.3; color: var(--accent); }
+.article-kicker { margin: 0 0 20px; color: var(--muted); font-weight: 600; font-size: 0.95rem; }
+.article-text p { margin: 0 0 1em; }
+.article-text h2 { font-size: 1rem; font-weight: 700; color: var(--accent); margin: 1.8em 0 0.5em; }
+.article-signature { margin: 2.2em 0 0; font-weight: 700; color: var(--accent); }
+.bib { margin-top: 2em; padding-top: 1em; border-top: 1px solid rgba(21,58,68,0.2); font-size: 0.88rem; color: #555; }
+.bib h3 { font-size: 0.9rem; color: var(--accent); margin: 0 0 0.8em; }
+.bib ol { margin: 0; padding-left: 1.4em; }
+.bib li { margin-bottom: 0.8em; line-height: 1.5; }
+.bib a { color: var(--accent); }
+.chapter-separator { margin-top: 36px; border: none; border-top: 1px solid rgba(21,58,68,0.25); }
+.chapter-nav { display: flex; justify-content: space-between; margin-top: 16px; font-size: 0.9rem; gap: 16px; }
+.chapter-nav a { text-decoration: none; color: var(--accent); font-weight: 500; }
+.chapter-nav a:hover { color: #07333d; text-decoration: underline; }
+.top-actions { display: flex; flex-direction: column; gap: 0; margin-bottom: 22px; }
+.nav-links { display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid rgba(21,58,68,0.2); }
+.print-row { display: flex; justify-content: flex-end; padding-top: 8px; }
+.back-link { text-decoration: none; color: var(--accent); font-weight: 500; font-size: 0.9rem; }
+.back-link:hover { color: #07333d; }
+@media (min-width: 700px) { .container { padding: 36px 28px 42px; } h1 { font-size: 1.72rem; } }
+@media print { @page { size: A4; margin: 16mm; } body { background: #fff; color: #111; font-size: 11pt; } .container { max-width: none; padding: 0; } .top-actions, .print-button { display: none !important; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="top-actions">
+    <div class="nav-links">
+      <a class="back-link" href="index.html">← Torna agli articoli</a>
+    </div>
+    <div class="print-row">
+      <button class="print-button" type="button" onclick="window.print()">
+        <svg class="print-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9V3h12v6"></path><path d="M6 18h12v3H6z"></path>
+          <rect x="3" y="9" width="18" height="9" rx="2" ry="2"></rect>
+        </svg>
+        Stampa
+      </button>
+    </div>
+  </div>
+
+  <div class="article-date">14 dicembre 2026</div>
+  <h1 style="margin-bottom:20px">Gli spalti deserti</h1>
+
+  <div class="article-text">
+
+<p>Molti di noi vivono questa fine del 2026 con un misto di angoscia e di spaesamento. Le guerre, che si sono rapidamente appropriate delle prodigiose conquiste delle tecnoscienze senza per questo rinunciare al loro spietato carico di tragedie. Il contrasto, talvolta sfacciato e insultante, tra la narrazione che la comunicazione ci somministra quotidianamente e la vita di tutti i giorni. E in cima a tutto la consapevolezza di essere testimoni di un mondo che sta evaporando nei suoi principi e valori senza che a noi, e soprattutto ai giovani, vengano affidati l’idea e il progetto di un dopo, di un domani da costruire.
+</p>
+<p>A questo si aggiunga quel senso di impotenza e di frustrazione di noi europei che assistiamo all’irrilevanza delle istituzioni comunitarie e alla progressiva marginalizzazione di popoli e culture che per millenni hanno rappresentato il cuore della civiltà.
+</p>
+<p>Veniamo poi alle vicende del nostro Paese, dilaniato da conflitti politici di cui facciamo fatica a comprendere il senso e soprattutto le finalità. Il 2027 sarà l’anno del rinnovo del Parlamento, come vuole il dettato costituzionale, ma più che un passaggio naturale del nostro sistema democratico sembra avvicinarsi l’ora della resa dei conti.
+</p>
+<p>Avremmo bisogno di tranquillità per una valutazione serena della fase che si sta per concludere e per decidere a chi consegnare la nostra fiducia per un quinquennio che si annuncia gravido di problemi e pericoli. Ci attendiamo che un’informazione attenta e rispettosa, e che abbia a cuore anzitutto il bene collettivo, ci aiuti in questa scelta non facile.
+</p>
+<p>Al contrario, siamo sommersi da urla, rabbia, odio e soprattutto da discorsi che sono programmaticamente e, ahimè, consapevolmente falsi.
+</p>
+<p>Ci dicono che dobbiamo scegliere tra due proposte, o meglio tra due poli, due coalizioni, ciascuna delle quali riunisce soggetti con valori, princìpi, interessi e visioni del mondo anche molto diversi. Il collante è un altro, e il meccanismo del premio previsto dalla nuova legge elettorale aiuta a capire quale. Chi non si allea, chi non si coalizza, non può partecipare al gioco (al più può fare il raccattapalle) e comunque non potrà concorrere per il premio finale. Capita spesso che da una delle due parti non si trovi un allenatore sufficientemente autorevole, un vero mister, in grado di imporsi e decidere chi deve scendere in campo. L’immagine che se ne ricava è quella sconfortante di uno spogliatoio rissoso e autolesionista che agli occhi di chi guarda e dei suoi stessi tifosi è destinato a perdere prima ancora del calcio di inizio. E alla fine molti di noi decidono di disertare gli spalti, preferendo un tranquillo weekend in famiglia.
+</p>
+<p>Ma è proprio così che deve essere? Siamo di fronte a qualcosa di inesorabilmente necessario?
+</p>
+<p>Proviamo a ragionare e soprattutto a farlo fuori dagli schemi che, con gli strumenti della propaganda e una buona dose di malafede, ci vengono presentati come inevitabili.
+</p>
+<p>Il tutto nasce dall’aver costruito una teoria a partire da due postulati, cioè proposizioni o affermazioni sulla realtà non dimostrabili ma che vengono assunte come vere per convenzione. Il primo è il postulato della governabilità (le politiche economiche e sociali di un Paese traggono vantaggi maggiori se a guidarlo è un governo stabile, la cui durata copra possibilmente un’intera legislatura). L’altro postulato, che in qualche modo viene fatto passare come un corollario del precedente, riguarda l’introduzione di un meccanismo elettorale che preveda tra l’altro, come nel nostro caso, un consistente premio in seggi a chi superi una certa soglia percentuale di consensi.
+</p>
+<p>Diciamo subito che nessuno dei due postulati è compatibile con gli assunti e l’architettura della carta costituzionale vigente o, per essere più prudenti, non ne è diretta conseguenza. Potremmo anche affermare, senza correre il rischio di essere smentiti, che almeno in un caso c’è un evidente e stridente contrasto. La legge elettorale di recente conio prevede infatti che, insieme ai componenti di ciascuna squadra, ci venga consegnato un allenatore già scelto, il cui nome è condizione per scendere in campo: una nomina che la Costituzione riserva al Capo dello Stato.
+</p>
+<p>Inoltre, non pochi sono i dubbi sui vantaggi che un sistema liberaldemocratico possa trarre da un modello istituzionale così rivisitato.
+</p>
+<p>Già assistiamo ai primi contraccolpi. Le inevitabili difficoltà che incontrano i partiti a riconoscersi in una medesima coalizione, e i giocatori ad accordarsi sul nome del mister, vengono additate al pubblico ludibrio ed etichettate come debolezza della politica e fallimento di intere tradizioni culturali e ideali. Se invece decidessimo di liberarci di quei postulati ingombranti, scopriremmo soltanto la dialettica di posizioni genuinamente distinte, che stentano a convergere in una sintesi preventiva dettata dalla pura convenienza di potere, anziché ricercata come naturale e opportuna mediazione politica per il raggiungimento di specifici obiettivi di governo.
+</p>
+<p>Il continuo ricorso al «ma anche quegli altri…» non fa che alimentare il nostro spaesamento e l’impossibilità di trovare, in quei menù obbligati e raffazzonati, il referente politico cui affidare in modo convinto e consapevole la piccola, ma per noi significativa, parte della nostra sovranità.
+</p>
+<p>Saranno sempre di più quelli che, sconfitti e impauriti, sceglieranno di restare tra le protettive mura domestiche.
+</p>
+<p>Ma siamo sicuri che a tutti dispiaccia?
+</p>
+
+<p class="article-signature">Sandro Petruccioli</p>
+
+  </div>
+
+  <hr class="chapter-separator">
+  <div class="chapter-nav">
+    <a href="2026-08-23-articolo-33.html" style="margin-left:auto">Leggi anche: «I paradossi della sovranità» →</a>
+  </div>
+
+  <footer>
+    <p style="margin-top:2.5em; font-size:0.9em; color:#444;"></p>
+  </footer>
+
+</div>
+</body>
+</html>
